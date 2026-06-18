@@ -40,6 +40,7 @@ void editar(struct aluno alunos[], int total) {
     int encontrado = 0;
     printf("Digite o numero da matricula: ");
     scanf("%d", &matriculaEditar);
+    getchar();
 
     for (int i = 0; i < total; i++){
         if (alunos[i].matricula == matriculaEditar){
@@ -120,6 +121,7 @@ int main() {
         printf("0. Sair\n");
         printf("Digite uma opção: ");
         scanf("%d", &opcao);
+        getchar();
 
         switch (opcao) {
             case 1:
