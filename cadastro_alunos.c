@@ -18,6 +18,7 @@ struct aluno {
     printf("\nDigite o nome do aluno: ");
     fgets(alunos[*total].nome, 50, stdin);
     alunos[*total].nome[strcspn(alunos[*total].nome, "\n")] = '\0';
+    getchar();
     printf("\nDigite o número da matricula: ");
     scanf("%d", &alunos[*total].matricula);
     printf("\nDigite a nota: ");
